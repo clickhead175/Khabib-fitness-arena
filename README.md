@@ -26,7 +26,7 @@ Import this repository into Vercel and use the following settings:
 
 - Framework preset: `Other`
 - Build command: none
-- Output directory: `.`
+- Output directory: `public`
 
 The included `vercel.json` serves the static HTML, CSS and JavaScript directly.
 
@@ -36,5 +36,5 @@ The included `vercel.json` serves the static HTML, CSS and JavaScript directly.
 - `styles.css` - Design system and responsive styles
 - `app.js` - Catalogue, cart and interaction logic
 - `Logo.png` - Official business mascot
-- `public/images/products/` - Required product image assets
+- `public/images/products/` - Required JPG product image assets
 - `vercel.json` - Vercel static deployment configuration

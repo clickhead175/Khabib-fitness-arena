@@ -17,4 +17,10 @@ desktop-*.png
 mobile-*.png
 public/images/products/*-candidate.jpg
 public/images/products/exact-*.jpg
-public/images/products/*.jpg
+public/images/products/bench-candidate.jpg
+public/images/products/gym-candidate.jpg
+public/images/products/kettlebell-candidate.jpg
+public/images/products/plate-candidate.jpg
+public/images/products/rod-candidate.jpg
+public/images/products/yoga-candidate.jpg
+public/images/products/zee-candidate.jpg
