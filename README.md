@@ -20,6 +20,16 @@ Open `http://localhost:4173`.
 - Contact form that opens a prepared WhatsApp message
 - Local optimized product and brand assets
 
+## Deploy to Vercel
+
+Import this repository into Vercel and use the following settings:
+
+- Framework preset: `Other`
+- Build command: none
+- Output directory: `.`
+
+The included `vercel.json` serves the static HTML, CSS and JavaScript directly.
+
 ## Project files
 
 - `index.html` - Page structure and metadata
@@ -27,3 +37,4 @@ Open `http://localhost:4173`.
 - `app.js` - Catalogue, cart and interaction logic
 - `Logo.png` - Official business mascot
 - `public/images/products/` - Required product image assets
+- `vercel.json` - Vercel static deployment configuration
